@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirect Testing Checklist for Website Migrations</title>
+<style>body{max-width:44rem;margin:3rem auto;padding:0 1rem;font:1rem/1.65 system-ui;color:#18242e}h1,h2{line-height:1.2}a{color:#0056a3}code{background:#eef2f5;padding:.1em .25em}</style>
+<main>
+<h1>Redirect Testing Checklist for Website Migrations</h1>
+<p>Use this checklist when moving a public page. For example, if <code>/docs/install_guide/</code> moves to <code>/docs/install-guide/</code>, a bookmark to the old address should still open the installation guide.</p>
+<h2>Before launch</h2>
+<ol><li>Record each old URL and its expected replacement. Include paths from your sitemap, analytics, and frequently linked documentation.</li><li>Check the old URL without following redirects. For a permanent move, expect a 301 or 308 with a <code>Location</code> header pointing to the replacement.</li><li>Follow the redirect. Confirm that it reaches the intended page in one hop when possible and that the final page returns 200.</li><li>Test required query parameters separately. If an old link carries <code>?lang=en</code>, verify that the destination preserves the language selection when appropriate.</li></ol>
+<h2>After launch</h2>
+<p>Repeat the checks on the public hostname. Update internal links and sitemap entries to point straight to the destination. Keep the mapping so you can retest the old URLs after future changes.</p>
+<p>For help deciding whether to change an existing slug, read <a href="https://www.googledxb.com/2026/10/blog-post_761.html">the GoogleDXB guide to hyphens and underscores in URLs</a>.</p>
+</main>
+</html>
