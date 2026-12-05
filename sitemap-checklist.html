@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XML Sitemap Checklist After a Website Migration</title>
+<style>body{max-width:44rem;margin:3rem auto;padding:0 1rem;font:1rem/1.65 system-ui;color:#18242e}h1,h2{line-height:1.2}a{color:#0056a3}code{background:#eef2f5;padding:.1em .25em}</style>
+</head>
+<body><main>
+<h1>XML Sitemap Checklist After a Website Migration</h1>
+<p>A new sitemap should list the pages you want search engines to discover. Start with the final URLs from your redirect map and check that each one opens the intended public page.</p>
+<h2>Review each URL before exporting</h2>
+<ul><li>Keep the current canonical URL for each page you intend to have indexed.</li><li>Exclude old URLs that redirect, retired pages, duplicates, and pages marked <code>noindex</code>.</li><li>Check the scheme and hostname. A staging URL can look almost identical to its production equivalent.</li></ul>
+<p>For example, if <code>/docs/setup_old/</code> redirects to <code>/docs/setup/</code>, include the final production URL in the new sitemap. Keep the old path in your redirect map so you can retest bookmarks and external links.</p>
+<h2>Generate and check the XML</h2>
+<p>For a small site, paste the approved URLs into the <a href="https://aliseotool.com/tools/sitemap-generator.html">Ali SEO Tools XML sitemap generator</a> to produce an XML file. Before uploading it, compare several entries with your approved list. The generator formats the list you provide, so verify redirects and indexing instructions separately.</p>
+<h2>Check after launch</h2>
+<p>Open the uploaded sitemap on the production host, verify several listed pages, then submit the sitemap in Search Console. Keep the redirect checks in the <a href="./">website migration checklist</a> on your launch plan.</p>
+</main></body></html>
